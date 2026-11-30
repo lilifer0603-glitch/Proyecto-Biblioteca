@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+:root{--fondo:#f4f1eb;--panel:#fffdf8;--texto:#2e342c;--suave:#777d72;--verde:#526b54;--verde-claro:#e7ede5;--linea:#e5e1d8;--oro:#b78b4a}
+body{margin:0;background:var(--fondo);color:var(--texto);font-family:"DM Sans",Arial,sans-serif}
+.pagina{width:min(1120px,92%);margin:0 auto;padding:62px 0 42px}
+.encabezado{margin-bottom:30px}.marca{font-size:11px;letter-spacing:2px;font-weight:700;color:var(--verde);margin-bottom:18px;display:flex;gap:10px;align-items:center}.marca-icono{font-size:20px}
+h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(34px,5vw,54px);letter-spacing:-1px;margin:0 0 12px;font-weight:700}h1 span{color:var(--verde)}
+.encabezado p{color:var(--suave);margin:0;line-height:1.7;font-size:15px}
+.resumen{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:24px}
+.tarjeta-resumen{display:flex;align-items:center;gap:15px;background:var(--panel);border:1px solid var(--linea);border-radius:14px;padding:20px 22px;box-shadow:0 5px 20px #39452a0a}
+.icono{font-size:26px}.subtitulo{display:block;color:var(--suave);font-size:12px;margin-bottom:6px}.tarjeta-resumen strong{font-size:22px}
+.contenedor-tabla{background:var(--panel);border:1px solid var(--linea);border-radius:18px;padding:26px;box-shadow:0 8px 35px #39452a0b}
+.cabecera-tabla{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:22px}.kicker{color:var(--oro);font-size:10px;font-weight:700;letter-spacing:2px;display:block;margin-bottom:8px}h2{font-family:"Playfair Display",Georgia,serif;margin:0;font-size:26px}.sello{font-size:10px;letter-spacing:1px;font-weight:700;color:var(--verde);background:var(--verde-claro);border:1px solid #d4e0d2;padding:9px 12px;border-radius:999px}
+.tabla-scroll{overflow-x:auto}
+#tablaLibros{width:100%!important;border-collapse:collapse!important}
+#tablaLibros thead th{background:#eef2eb!important;color:#53624f!important;border-bottom:1px solid var(--linea)!important;text-transform:uppercase;letter-spacing:.5px;font-size:11px!important}
+#tablaLibros tbody td{color:#42483e!important;border-bottom:1px solid #ebe8e1!important;padding:13px 10px!important;font-size:13px}
+#tablaLibros tbody tr{background:transparent!important}#tablaLibros tbody tr:hover{background:#f4f6f0!important}
+.instruccion{display:flex;align-items:center;gap:9px;color:var(--suave);font-size:12px;margin:18px 0 0}.indicador{width:8px;height:8px;background:#7aab79;border-radius:50%}
+footer{text-align:center;color:#8b8e83;font-size:12px;padding:24px 15px 35px}footer strong{color:#4c5849}footer span{padding:0 7px;color:var(--oro)}
+.dt-container{color:var(--suave)!important;font-size:12px!important}
+.dt-container .dt-search input,.dt-container .dt-length select{background:#fff!important;color:var(--texto)!important;border:1px solid #dcded5!important;border-radius:8px!important;padding:8px 10px!important;outline:none}
+.dt-container .dt-search input:focus{border-color:var(--verde)!important}
+.dt-container .dt-paging .dt-paging-button{color:var(--texto)!important;border-radius:8px!important;border:1px solid transparent!important}
+.dt-container .dt-paging .dt-paging-button:hover{background:#edf2e9!important;border:1px solid #dce4d7!important;color:var(--texto)!important}
+.dt-container .dt-paging .dt-paging-button.current{background:var(--verde)!important;color:white!important;border:0!important}
+.dt-container .dt-paging .dt-paging-button.disabled{color:#aaa!important}.dt-container .dt-info{color:var(--suave)!important;padding-top:15px!important}
+.dt-container .dt-length,.dt-container .dt-search{margin-bottom:14px}
+@media(max-width:700px){.pagina{padding-top:38px}.resumen{grid-template-columns:1fr}.contenedor-tabla{padding:17px}.cabecera-tabla{align-items:flex-start;flex-direction:column}.sello{align-self:flex-start}}

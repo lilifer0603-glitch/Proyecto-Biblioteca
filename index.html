@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biblioteca | Catálogo de libros</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.datatables.net/2.1.8/css/dataTables.dataTables.min.css">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <main class="pagina">
+    <header class="encabezado">
+      <div class="marca"><span class="marca-icono">▤</span> BIBLIOTECA DIGITAL</div>
+      <h1>Un mundo entre <span>páginas</span></h1>
+      <p>Consulta nuestra selección de libros, conoce sus autores y explora el catálogo.</p>
+    </header>
+    <section class="resumen">
+      <div class="tarjeta-resumen"><div class="icono">📚</div><div><span class="subtitulo">Libros registrados</span><strong id="cantidadLibros">—</strong></div></div>
+      <div class="tarjeta-resumen"><div class="icono">✍️</div><div><span class="subtitulo">Autores distintos</span><strong id="cantidadAutores">—</strong></div></div>
+      <div class="tarjeta-resumen"><div class="icono">🏷️</div><div><span class="subtitulo">Géneros</span><strong id="cantidadGeneros">—</strong></div></div>
+    </section>
+    <section class="contenedor-tabla">
+      <div class="cabecera-tabla"><div><span class="kicker">CATÁLOGO</span><h2>Listado de libros</h2></div><span class="sello">JSON · DATATABLES</span></div>
+      <div class="tabla-scroll">
+        <table id="tablaLibros" class="display">
+          <thead><tr><th>ID</th><th>Título</th><th>Autor</th><th>Género</th><th>Año</th><th>Existencias</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="instruccion"><span class="indicador"></span> Usa el buscador, ordena las columnas o cambia el número de registros.</p>
+    </section>
+  </main>
+  <footer>Proyecto de Programación Web <span>·</span> <strong>FERNANDA LILIANA RIOS GARCIA Y DIANA ELIZABETH TEOFILO ALMAZAN</strong></footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.datatables.net/2.1.8/js/dataTables.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
